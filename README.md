@@ -6,6 +6,14 @@ The classifier is [Kanana 1.5 8B](https://huggingface.co/kakaocorp/kanana-1.5-8b
 
 The trained LoRA adapter is not included. To run predictions you need to train your own or supply a compatible one.
 
+![Text analyzer page with a Korean sample pasted in](assets/analyze.png)
+
+*Paste a text of up to 2,000 characters and start the analysis. The interface is in Korean.*
+
+![Data page showing the 11:1 imbalance between human and AI texts](assets/data.png)
+
+*The data page explains how the training set was built, starting from 11 human texts for every AI text.*
+
 ## Training setup
 
 | Setting | Value |
