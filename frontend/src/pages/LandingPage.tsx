@@ -62,7 +62,7 @@ export default function LandingPage() {
           {/* Stats Grid */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 max-w-4xl mx-auto">
             {[
-              { value: '94.46%', label: 'ACCURACY' },
+              { value: '94.46%', label: 'AUC' },
               { value: '8B', label: 'PARAMETERS' },
               { value: '<2s', label: 'ANALYSIS' },
               { value: '∞', label: 'PARAGRAPHS' },
